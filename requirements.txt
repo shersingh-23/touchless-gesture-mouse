@@ -1,0 +1,11 @@
+# Hand Gesture Mouse Controller -- dependencies
+# Verified working on Python 3.10-3.12
+
+numpy>=2.0.0
+opencv-python>=4.9.0
+mediapipe>=0.10.14
+matplotlib>=3.8.0
+pyautogui>=0.9.54
+
+# --- optional / dev ---
+# pytest>=8.0.0          # for running tests/test_cnn.py with pytest instead of `python`
